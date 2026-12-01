@@ -1,0 +1,3 @@
+[default.extend-words]
+# install-tl-unx.tar.gz is TeX Live's installer archive
+unx = "unx"
