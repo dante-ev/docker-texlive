@@ -26,13 +26,16 @@ We use letters instead of numbers to avoid confusion with the automatic builds s
 
 Note that this version is continuously built based on [texlive/texlive](https://gitlab.com/islandoftex/images/texlive).
 
-### Changed
+## TeXLive 2026
 
+### [2026-D] &ndash; 2026-12-01
+
+#### Changed
+
+- Updated the TeX Live base image to `TL2026-2026-11-29-full`.
 - Updated `pandoc` to [3.14](https://github.com/jgm/pandoc/releases/tag/3.14)
 - Updated `plantuml` to [v1.2026.10](https://github.com/plantuml/plantuml/releases/tag/v1.2026.10)
 - Updated `@mermaid-js/mermaid-cli` to [12.2.0](https://github.com/mermaid-js/mermaid-cli/releases/tag/12.2.0)
-
-## TeXLive 2026
 
 ### [2026-C] &ndash; 2026-10-18
 
@@ -294,7 +297,8 @@ Note that this version is continuously built based on [texlive/texlive](https://
 
 Initial release
 
-[edge]: https://github.com/koppor/docker-texlive/compare/2026-C...HEAD
+[edge]: https://github.com/koppor/docker-texlive/compare/2026-D...HEAD
+[2026-D]: https://github.com/koppor/docker-texlive/compare/2026-C...2026-D
 [2026-C]: https://github.com/koppor/docker-texlive/compare/2026-B...2026-C
 [2026-B]: https://github.com/koppor/docker-texlive/compare/2026-A...2026-B
 [2026-A]: https://github.com/koppor/docker-texlive/compare/2025-A...2026-A
