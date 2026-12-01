@@ -6,7 +6,6 @@ This Docker image supports full TeX Live with following additions:
 - [bibtool](https://github.com/ge-ne/bibtool)
 - [DEPP](https://gitlab.com/islandoftex/texmf/depp) - Dependency Printer for TeX Live
 - [fig2dev](https://sourceforge.net/projects/mcj/) - to convert xfig figures
-- [Gnuplot](http://www.gnuplot.info/)
 - [GraphViz](https://www.graphviz.org/)
 - [Inkscape](https://inkscape.org/)
 - [LaTeXML](https://github.com/brucemiller/LaTeXML)
@@ -21,6 +20,7 @@ The base image already provides, among others,
 [latexmk](https://www.ctan.org/pkg/latexmk/),
 Python 3 with [pygments](https://pygments.org/) (for [minted](https://ctan.org/pkg/minted)),
 Java,
+[Gnuplot](https://www.gnuplot.info/) (for the gnuplot backend of [pgfplots](https://ctan.org/pkg/pgfplots)),
 and Git.
 
 It builds on the [full TeX Live image by "Island of TeX"](https://gitlab.com/islandoftex/images/texlive) with additions considered important.
