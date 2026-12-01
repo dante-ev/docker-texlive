@@ -93,3 +93,9 @@ npx -y markdownlint-cli2 "**/*.md"
 npx --yes --package textlint@15.8.0 --package textlint-rule-terminology@5.2.16 \
   --package textlint-rule-common-misspellings@1.0.1 textlint $(git ls-files '*.md')
 ```
+
+## Spell checks
+
+`.github/workflows/check-typos.yml` runs [typos](https://github.com/crate-ci/typos) on the
+whole repo. Allow false positives (file names, foreign words) in `.typos.toml` under
+`[default.extend-words]`.
