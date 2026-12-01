@@ -97,5 +97,5 @@ npx --yes --package textlint@15.8.0 --package textlint-rule-terminology@5.2.16 \
 ## Spell checks
 
 `.github/workflows/check-typos.yml` runs [typos](https://github.com/crate-ci/typos) on the
-whole repo. Allow false positives (file names, foreign words) in `.typos.toml` under
+whole repository. Allow false positives (filenames, foreign words) in `.typos.toml` under
 `[default.extend-words]`.
