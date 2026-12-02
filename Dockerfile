@@ -104,12 +104,11 @@ done
 exec /usr/local/bin/mmdc-real -p /etc/mermaid/puppeteer-config.json "$@"
 EOF_MMDC
 
-# TikZ-UML is not on CTAN, so it is not part of TeX Live
+# TikZ-UML is not on CTAN, so it is not part of TeX Live.
+# Vendored on the orphan branch tikz-uml, because perso.ensta.fr is often unreachable from CI.
 RUN mkdir -p /usr/local/texlive/texmf-local/tex/latex/tikz-uml && \
-    curl -o /tmp/tikzuml.tbz -sSL https://perso.ensta.fr/~kielbasi/tikzuml/var/files/src/tikzuml-v1.0-2016-03-29.tbz && \
-    echo "0cbc4a20c8ed40162b3b9ab1400b174293ec1ad7508e640ca879e78c45a105d0  /tmp/tikzuml.tbz" | sha256sum -c - && \
-    tar xjf /tmp/tikzuml.tbz -C /usr/local/texlive/texmf-local/tex/latex/tikz-uml --strip-components=1 tikzuml-v1.0-2016-03-29/tikz-uml.sty && \
-    rm /tmp/tikzuml.tbz && \
+    curl -o /usr/local/texlive/texmf-local/tex/latex/tikz-uml/tikz-uml.sty -sSL https://raw.githubusercontent.com/dante-ev/docker-texlive/ecd080e882ab60ec3e3a42273fd456ca0a6f1f57/tikz-uml.sty && \
+    echo "b9f268da509ab1a1534a9f135e6ee2af14cfde1cf4b11e0c4c78bc20945c2ddc  /usr/local/texlive/texmf-local/tex/latex/tikz-uml/tikz-uml.sty" | sha256sum -c - && \
     mktexlsr /usr/local/texlive/texmf-local
 
 # tlcockpit is a JavaFX GUI, unusable in a container, and bundles jackson-databind 2.9.4 with critical CVEs.
