@@ -105,6 +105,7 @@ exec /usr/local/bin/mmdc-real -p /etc/mermaid/puppeteer-config.json "$@"
 EOF_MMDC
 
 # TikZ-UML is not on CTAN, so it is not part of TeX Live.
+# Source: https://plmlab.math.cnrs.fr/tikzuml/tikzuml/ (homepage: https://tikzuml.pages.math.cnrs.fr/).
 # Vendored on the orphan branch tikz-uml, so the build does not depend on another server.
 RUN mkdir -p /usr/local/texlive/texmf-local/tex/latex/tikz-uml && \
     curl -o /usr/local/texlive/texmf-local/tex/latex/tikz-uml/tikz-uml.sty -sSL https://raw.githubusercontent.com/dante-ev/docker-texlive/3bcc6d5ccf4cb33279261cd8bcf5c4af03a26b4d/tikz-uml.sty && \
