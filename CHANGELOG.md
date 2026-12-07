@@ -26,11 +26,14 @@ We use letters instead of numbers to avoid confusion with the automatic builds s
 
 Note that this version is continuously built based on [texlive/texlive](https://gitlab.com/islandoftex/images/texlive).
 
-### Changed
-
-- Updated [TikZ-UML](https://plmlab.math.cnrs.fr/tikzuml/tikzuml) from 1.0 to 2.0a. Version 2 renames some commands, e.g., `\umlvirt` is now `\umlvirtual`.
-
 ## TeXLive 2026
+
+### [2026-E] &ndash; 2026-12-07
+
+#### Changed
+
+- Updated the TeX Live base image to `TL2026-2026-12-06-full`.
+- Updated [TikZ-UML](https://plmlab.math.cnrs.fr/tikzuml/tikzuml) from 1.0 to 2.0a. Version 2 renames some commands, e.g., `\umlvirt` is now `\umlvirtual`.
 
 ### [2026-D] &ndash; 2026-12-01
 
@@ -301,7 +304,8 @@ Note that this version is continuously built based on [texlive/texlive](https://
 
 Initial release
 
-[edge]: https://github.com/koppor/docker-texlive/compare/2026-D...HEAD
+[edge]: https://github.com/koppor/docker-texlive/compare/2026-E...HEAD
+[2026-E]: https://github.com/koppor/docker-texlive/compare/2026-D...2026-E
 [2026-D]: https://github.com/koppor/docker-texlive/compare/2026-C...2026-D
 [2026-C]: https://github.com/koppor/docker-texlive/compare/2026-B...2026-C
 [2026-B]: https://github.com/koppor/docker-texlive/compare/2026-A...2026-B
