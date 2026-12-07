@@ -26,6 +26,10 @@ We use letters instead of numbers to avoid confusion with the automatic builds s
 
 Note that this version is continuously built based on [texlive/texlive](https://gitlab.com/islandoftex/images/texlive).
 
+### Changed
+
+- Updated [TikZ-UML](https://plmlab.math.cnrs.fr/tikzuml/tikzuml) from 1.0 to 2.0a. Version 2 renames some commands, e.g., `\umlvirt` is now `\umlvirtual`.
+
 ## TeXLive 2026
 
 ### [2026-D] &ndash; 2026-12-01
