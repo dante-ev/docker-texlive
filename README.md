@@ -77,7 +77,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Set up Git repository
-        uses: actions/checkout@v2
+        uses: actions/checkout@v7
       - name: Compile document.tex
         uses: dante-ev/latex-action@edge
         with:
@@ -117,7 +117,7 @@ jobs:
       image: danteev/texlive:latest
     steps:
     - name: Checkout
-      uses: actions/checkout@v2
+      uses: actions/checkout@v7
     - name: Build LaTeX
       run: |
         for project in $(ls); do
@@ -170,9 +170,9 @@ jobs:
     container:
       image: danteev/texlive
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - run: latexmk -pdf document.tex
-      - uses: https://code.forgejo.org/forgejo/upload-artifact@v4
+      - uses: https://code.forgejo.org/forgejo/upload-artifact@v5
         with:
           name: document
           path: document.pdf
