@@ -20,7 +20,7 @@ jobs:
   # Builds each platform on a native runner (arm64 on ubuntu-24.04-arm) and merges them into one
   # multi-platform image. Emulating arm64 with QEMU made the font-cache warm-up take hours.
   build:
-    uses: docker/github-builder/.github/workflows/build.yml@bb1eb9fb69408ac52395fb21f49c6b52d564529a # v1.20.0
+    uses: docker/github-builder/.github/workflows/build.yml@484676bccc2a2e573625b1b506d935e1224ee334 # v1.21.0
     permissions:
       contents: read # to fetch the repository content
       id-token: write # for signing attestations with GitHub OIDC
